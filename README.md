@@ -94,7 +94,7 @@ I'm committed to solving one Java coding problem every day for 365 days to impro
 - 💻 Prepare for coding interviews
 - 🚀 Maintain an active GitHub contribution streak
 
-🔗 **Repository:** https://github.com/madhumithas190607-crypto/365-days-of-java
+🔗 **Repository:** https://github.com/madhumithas190607-crypto/365-Days-of-Code
 
 ---
 
