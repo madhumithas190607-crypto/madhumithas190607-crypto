@@ -82,6 +82,22 @@ Python • Streamlit • Groq API
 
 ---
 
+# 📅 365 Days of Java Challenge
+
+I'm committed to solving one Java coding problem every day for 365 days to improve my problem-solving skills, consistency, and programming knowledge.
+
+### Goals
+
+- ✅ Build a daily coding habit
+- ☕ Strengthen Java fundamentals
+- 🧠 Improve Data Structures & Algorithms
+- 💻 Prepare for coding interviews
+- 🚀 Maintain an active GitHub contribution streak
+
+🔗 **Repository:** https://github.com/madhumithas190607-crypto/365-days-of-java
+
+---
+
 # 🌱 Currently Learning
 
 - Java
